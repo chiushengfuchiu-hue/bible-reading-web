@@ -6,3 +6,5 @@ async function loadGuide(w,p,bodies){
  const full=el('details','','weekly-guide');full.append(el('summary','整週全文'),el('div',g.full,'guide daily-body'));p.append(full);
  }catch(e){if(p.isConnected){bodies.forEach(body=>body.textContent='本日文字導讀尚未同步或暫時無法讀取。');if(w.text){const full=el('details','','weekly-guide');full.append(el('summary','整週全文'),el('div',w.text,'guide daily-body'));p.append(full)}}console.warn('Guide unavailable',e)}
 }
+
+$('lineShare').onclick=()=>{if(!data||!data.weeks[idx])return;const u=new URL('https://liff.line.me/2012903874-PMoGSofC');u.searchParams.set('mode','bible');u.searchParams.set('week',data.weeks[idx].id);location.href=u.href};
