@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "scope": "cloud_repository_check",
-  "checked_at": "2026-12-05T14:41:34.016285+08:00",
+  "checked_at": "2026-12-05T15:00:32.266861+08:00",
   "weeks": [
     {
       "week": "四-2026-50",
@@ -42,35 +42,35 @@
           "status": "已公開",
           "detail": "API 確認公開；未實際播放",
           "resource_url": "https://youtu.be/ItVxeyCXg7I",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "導讀 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "2026年導讀進度第五十周_啟示錄8章6節至12章6節；Sun, 22 Nov 2026 10:41:32 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/2d3416fd-95c9-4bae-9839-ae94442474c7",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "逐節註解 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "第五十周逐節註解-啟示錄8章6節-12章6節；Sun, 22 Nov 2026 10:46:14 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a7a54a2f-de53-4959-8ae0-6986866b91e7",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書影片即時驗證",
           "status": "已公開",
           "detail": "API 確認公開；未實際播放",
           "resource_url": "https://www.youtube.com/watch?v=8AZJrfNFQV8",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "認識啟示錄這本經卷；Wed, 18 Nov 2026 10:57:21 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/bf3e6de5-5eae-487d-8bd1-d64959767201",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -119,28 +119,28 @@
           "status": "RSS 已收錄",
           "detail": "2026年導讀進度第五十一周_啟示錄12章7節至15章；Sun, 22 Nov 2026 10:42:28 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/29c4b686-bfc8-4449-a594-2611778aa1bf",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "逐節註解 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "第五十一周逐節註解-啟示錄12章7節-15章；Sun, 22 Nov 2026 10:49:15 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/1bf20da2-b489-4290-8875-46f0bbe50642",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書影片即時驗證",
           "status": "已公開",
           "detail": "API 確認公開；未實際播放",
           "resource_url": "https://www.youtube.com/watch?v=8AZJrfNFQV8",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "認識啟示錄這本經卷；Wed, 18 Nov 2026 10:57:21 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/bf3e6de5-5eae-487d-8bd1-d64959767201",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -189,28 +189,28 @@
           "status": "RSS 已收錄",
           "detail": "2026年導讀進度第五十二周_啟示錄16章至20章15節；Sun, 22 Nov 2026 10:43:24 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/4f55b572-bcc3-4943-9aba-00d27cc8c8af",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "逐節註解 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "第五十二周逐節註解-啟示錄16章-20章；Sun, 22 Nov 2026 10:56:50 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/be3e2105-b6dc-4838-965b-1ed26039eea2",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書影片即時驗證",
           "status": "已公開",
           "detail": "API 確認公開；未實際播放",
           "resource_url": "https://www.youtube.com/watch?v=8AZJrfNFQV8",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "認識啟示錄這本經卷；Wed, 18 Nov 2026 10:57:21 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/bf3e6de5-5eae-487d-8bd1-d64959767201",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -277,21 +277,21 @@
           "status": "RSS 已收錄",
           "detail": "認識經書-以斯拉尼希米這兩卷經卷(合併)；Sun, 22 Nov 2026 11:06:05 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書影片即時驗證",
           "status": "已公開",
           "detail": "API 確認公開；未實際播放",
           "resource_url": "https://www.youtube.com/watch?v=8AZJrfNFQV8",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "啟示錄｜認識經書 Podcast即時驗證",
           "status": "RSS 已收錄",
           "detail": "認識啟示錄這本經卷；Wed, 18 Nov 2026 10:57:21 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/bf3e6de5-5eae-487d-8bd1-d64959767201",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -358,7 +358,7 @@
           "status": "RSS 已收錄",
           "detail": "認識經書-以斯拉尼希米這兩卷經卷(合併)；Sun, 22 Nov 2026 11:06:05 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -425,7 +425,7 @@
           "status": "RSS 已收錄",
           "detail": "認識經書-以斯拉尼希米這兩卷經卷(合併)；Sun, 22 Nov 2026 11:06:05 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "尼希米記｜認識經書影片即時驗證",
@@ -438,7 +438,7 @@
           "status": "RSS 已收錄",
           "detail": "認識經書-以斯拉尼希米這兩卷經卷(合併)；Sun, 22 Nov 2026 11:06:05 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -505,7 +505,7 @@
           "status": "RSS 已收錄",
           "detail": "認識經書-以斯拉尼希米這兩卷經卷(合併)；Sun, 22 Nov 2026 11:06:05 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         }
       ]
     },
@@ -572,7 +572,7 @@
           "status": "RSS 已收錄",
           "detail": "認識經書-以斯拉尼希米這兩卷經卷(合併)；Sun, 22 Nov 2026 11:06:05 GMT；未實際播放",
           "resource_url": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
-          "last_verified_at": "2026-12-05T14:41:34.016285+08:00"
+          "last_verified_at": "2026-12-05T15:00:32.266861+08:00"
         },
         {
           "item": "但以理書｜認識經書影片即時驗證",
