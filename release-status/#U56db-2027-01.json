@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "week": "四-2027-01",
+  "release_date": "2026-12-25",
+  "checked_at": "2026-12-05T09:50:23.093183+08:00",
+  "scope": "local_snapshot",
+  "rows": [
+    {
+      "item": "每日讀經進度",
+      "status": "本機備妥",
+      "action": "更新 Excel 進度"
+    },
+    {
+      "item": "每日導讀文章",
+      "status": "本機備妥",
+      "action": "同步 Google Drive"
+    },
+    {
+      "item": "導讀影片",
+      "status": "本機備妥",
+      "action": "已排程，等待自動公開：2026-12-25 04:00 台灣時間"
+    },
+    {
+      "item": "導讀影片網站連結",
+      "status": "待驗證",
+      "action": "公開後確認網站連結"
+    },
+    {
+      "item": "導讀 Podcast",
+      "status": "缺項",
+      "action": "同步影音"
+    },
+    {
+      "item": "以斯拉記｜認識經書影片",
+      "status": "缺項",
+      "action": "同步影音"
+    },
+    {
+      "item": "以斯拉記｜認識經書 Podcast",
+      "status": "本機備妥",
+      "action": "同步影音"
+    },
+    {
+      "item": "啟示錄｜認識經書影片",
+      "status": "本機備妥",
+      "action": "同步影音"
+    },
+    {
+      "item": "啟示錄｜認識經書 Podcast",
+      "status": "本機備妥",
+      "action": "同步影音"
+    },
+    {
+      "item": "雙人 Podcast 網站連結",
+      "status": "缺項",
+      "action": "同步影音"
+    },
+    {
+      "item": "LINE 進度圖片",
+      "status": "本機備妥",
+      "action": "產生進度圖片／雲端部署"
+    },
+    {
+      "item": "讀經簽到連結",
+      "status": "本機備妥",
+      "action": "檢查簽到設定"
+    },
+    {
+      "item": "雲端網站部署",
+      "status": "待驗證",
+      "action": "檢查測試站部署及正式站發布版本"
+    },
+    {
+      "item": "影音公開及播放驗證",
+      "status": "待驗證",
+      "action": "公開時間後確認網站影音可播放"
+    }
+  ]
+}
