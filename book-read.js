@@ -1,0 +1,6 @@
+'use strict';
+const $=id=>document.getElementById(id),q=new URLSearchParams(location.search);let size=22;
+try{size=Math.max(18,Math.min(36,Number(localStorage.getItem('bible-font'))||22))}catch(e){}
+function font(){document.documentElement.style.setProperty('--reader-size',size+'px');try{localStorage.setItem('bible-font',String(size))}catch(e){}}
+font();$('smaller').onclick=()=>{size=Math.max(18,size-2);font()};$('larger').onclick=()=>{size=Math.min(36,size+2);font()};
+(async()=>{const [data,index]=await Promise.all([BibleFetch.json('data.json'),BibleFetch.json('book-intros/index.json')]);const w=data.weeks.find(x=>x.id===q.get('week')),name=q.get('book');if(!w||w.release_date>BibleEnv.today())throw Error('週次尚未開放');$('back').href='index.html?week='+encodeURIComponent(w.id);if(!w.books.includes(name))throw Error('經卷不符合週次');const id=index.mapping[name];if(!/^\d{1,2}$/.test(id))throw Error('文章尚未備妥');const a=await BibleFetch.json('book-intros/'+id+'.json');$('weekTitle').textContent=w.year+'年度第'+w.week+'週';$('reading').textContent=a.title;document.title=a.title;for(const text of a.paragraphs){const p=document.createElement('p');p.textContent=text;$('article').append(p)}$('source').textContent='文章來源：盧俊義牧師認識聖經經卷系列';})().catch(e=>{$('reading').textContent='無法載入經卷文章';$('article').textContent=e.message});
