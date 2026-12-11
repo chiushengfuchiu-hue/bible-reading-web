@@ -80,4 +80,8 @@ def main():
             print('LINE already accepted this retry key; duplicate skipped')
         else: raise SystemExit('LINE HTTP '+str(e.code))
     if len(messages)==1: raise SystemExit('Only diagnostic summary sent; resources not ready')
+    if os.getenv('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+            f.write('release_date='+w['release_date']+'\n')
+        (ROOT/'line-release-success.txt').write_text(wid+'\n', encoding='utf-8')
 if __name__=='__main__': main()
