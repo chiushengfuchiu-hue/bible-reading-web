@@ -8439,7 +8439,11 @@
           "day_id": "四-2027-01:2027-01-02"
         }
       ],
-      "resources": {},
+      "resources": {
+        "逐節註解 Podcast 1": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a5e018c5-b195-471f-a341-9f9708926b20",
+        "逐節註解 Podcast 2": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a80a181e-7755-46e4-8ffe-cee50c0d2af4",
+        "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/56a06ca0-9e46-4f46-8cc9-c089a5b83aca"
+      },
       "books": [
         "以斯拉記",
         "啟示錄"
@@ -8450,7 +8454,7 @@
       "text": "",
       "scheduled_guide": {
         "video_id": "CS9Tq1rGml8",
-        "publish_at": "2026-12-24T20:00:00+00:00"
+        "publish_at": "2026-12-24T16:00:00+00:00"
       }
     },
     {
@@ -8496,7 +8500,10 @@
           "day_id": "四-2027-02:2027-01-09"
         }
       ],
-      "resources": {},
+      "resources": {
+        "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/3c65d496-a750-40d5-b566-0e8db521bc13",
+        "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/85506e20-f663-4c42-8952-6830efbb5bd8"
+      },
       "books": [
         "以斯拉記"
       ],
@@ -8506,7 +8513,7 @@
       "text": "",
       "scheduled_guide": {
         "video_id": "DfyKOW4ibXI",
-        "publish_at": "2026-12-31T20:00:00+00:00"
+        "publish_at": "2026-12-31T16:00:00+00:00"
       }
     },
     {
@@ -11193,10 +11200,12 @@
     "歷代志上": {},
     "歷代志下": {},
     "以斯拉記": {
-      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215"
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
+      "認識經書影片": "https://www.youtube.com/watch?v=GEs28pM6kak"
     },
     "尼希米記": {
-      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215"
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
+      "認識經書影片": "https://www.youtube.com/watch?v=GEs28pM6kak"
     },
     "以斯帖記": {},
     "約伯記": {
